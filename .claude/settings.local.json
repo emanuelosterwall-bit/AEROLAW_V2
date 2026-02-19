@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /Users/emanuelosterwall/Documents/AEROLAWV2 status)",
+      "Bash(git -C:*)",
+      "Bash(git -C /Users/emanuelosterwall/Documents/AEROLAWV2 add project.md)"
+    ]
+  }
+}
